@@ -1,5 +1,5 @@
 
-const CACHE="dorm-box-b09089e6c8c5",SHELL=["/index.html","/manifest.webmanifest","/icons/icon-192.png","/icons/icon-512.png","/assets/app-BPcCE0U4.css","/assets/app-C2tppczA.js","/assets/database-schema-BNEn13ay.css","/assets/database-schema-DLALBJIA.js","/assets/diagnostics-C_J95k1z.js","/assets/vision_bundle-qHAtWFBm.js"];
+const CACHE="dorm-box-b9816e9b0f15",SHELL=["/index.html","/manifest.webmanifest","/icons/icon-192.png","/icons/icon-512.png","/assets/app-CA_gJRTe.js","/assets/app-eyAviAEf.css","/assets/database-schema-BNEn13ay.css","/assets/database-schema-DLALBJIA.js","/assets/diagnostics-C_J95k1z.js","/assets/vision_bundle-qHAtWFBm.js"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('dorm-box-')&&k!==CACHE).map(k=>caches.delete(k))))));
 self.addEventListener('fetch',e=>{
